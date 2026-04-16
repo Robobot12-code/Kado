@@ -1,0 +1,11 @@
+﻿Resolving dependencies...
+Downloading packages...
+  meta 1.17.0 (1.18.2 available)
+Got dependencies!
+1 package has newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing Kado...                                               
+
+   info - Unnecessary use of 'toList' in a spread - lib\screens\feedback_screen.dart:122:20 - unnecessary_to_list_in_spreads
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\silent_communication_button.dart:61:60 - deprecated_member_use
+
